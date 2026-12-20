@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+  <title>Privacy Policy — MVV Content Autopilot</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 1.1rem;
+      color: var(--text);
+    }
+    p, li { color: var(--muted); font-size: 0.96rem; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; }
+    nav {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --border: #1e293b;
+        --accent: #60a5fa;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">MVV Content Autopilot &middot; Operated by MVV Corporation &middot; Effective December 20, 2026</p>
+
+    <h2>1. No Third-Party User Data Collection</h2>
+    <p>MVV Content Autopilot is an internal MVV Corporation publishing utility. It does not accept public user accounts, does not collect personal information from third-party visitors, and uses zero analytics scripts, tracking pixels, or advertising cookies.</p>
+
+    <h2>2. Administrator-Only OAuth Tokens</h2>
+    <ul>
+      <li>OAuth authorization tokens (limited strictly to the <code>video.upload</code> Inbox Draft scope) are issued only for MVV Corporation's own administrator-authorized account.</li>
+      <li>Credentials and tokens are stored exclusively inside encrypted GitHub Actions Secrets and are never logged, committed to source control, or shared with third parties.</li>
+      <li>The OAuth callback page runs entirely inside the administrator's local browser and never transmits or forwards authorization codes to any external server.</li>
+    </ul>
+
+    <h2>3. Data Usage &amp; Retention</h2>
+    <p>Temporary media files are read solely to transfer approved Inbox Draft videos to TikTok via chunked <code>FILE_UPLOAD</code>. No viewer profiles, comments, messages, or third-party personal data are harvested or retained.</p>
+
+    <h2>4. No Selling or Sharing</h2>
+    <p>MVV Corporation never sells, rents, or trades any data processed by MVV Content Autopilot.</p>
+
+    <h2>5. Data Deletion Requests &amp; Revocation</h2>
+    <p>Administrators may revoke API access at any time from TikTok account security settings. To request deletion of any stored OAuth metadata or operational records, email <a href="mailto:mvvcorp.official@gmail.com">mvvcorp.official@gmail.com</a> with the subject line <strong>&ldquo;MVV Content Autopilot Data Deletion&rdquo;</strong>. Verified requests are processed promptly.</p>
+
+    <nav>
+      <a href="terms.html">Terms of Service</a> &middot;
+      <a href="callback.html">OAuth Callback</a>
+    </nav>
+  </main>
+</body>
+</html>
